@@ -1,0 +1,5 @@
+{
+  "name": "AI Image to Video Generator",
+  "description": "An advanced AI that generates ultra-realistic images and cinematic video clips from text prompts or your own uploaded images.",
+  "requestFramePermissions": []
+}
